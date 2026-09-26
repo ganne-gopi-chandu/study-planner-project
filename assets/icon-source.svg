@@ -1,0 +1,15 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <!-- Three load-gauge bars, echoing the app's day-load gauge signature
+       element — a rising-progress motif rather than a generic glyph. -->
+  <rect x="280" y="560" width="110" height="260" rx="55" fill="white" opacity="0.55"/>
+  <rect x="457" y="420" width="110" height="400" rx="55" fill="white" opacity="0.8"/>
+  <rect x="634" y="300" width="110" height="520" rx="55" fill="white"/>
+</svg>
